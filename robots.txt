@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://h-h-book-center-zeta.vercel.app/sitemap.xml
