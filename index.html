@@ -1,29 +1,41 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-PK">
 <head>
 <meta charset="UTF-8">
   <meta name="google-site-verification" content="Qwf3L0_h973rfS05xKLjqzBwKX0Iq6bucOliKMugTKU" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>H-H Book Center & Photostate | Premium Printing, Photocopy & Student Services</title>
-<meta name="description" content="H-H Book Center & Photostate — professional printing, photocopy, binding, typing, design and student services in 8HR2+3VH Mehrewala. Fast, reliable, affordable. Call or WhatsApp +92 335 4656732.">
-<meta name="keywords" content="H-H Book Center, Photostate, Printing, Photocopy, Thesis Binding, Spiral Binding, Typing Services, CV Design, 8HR2+3VH Mehrewala">
+<title>H-H Book Center & Photostate | Books, Stationery & Print Services</title>
+<meta name="description" content="H-H Book Center & Photostate — books, stationery, printing, photocopy, binding, typing and student services in 8HR2+3VH Mehrewala. Message us to check stock availability.">
 <meta name="author" content="H-H Book Center & Photostate">
 <meta name="theme-color" content="#0B2340">
+<link rel="canonical" href="https://h-h-book-center-zeta.vercel.app/">
+<meta name="robots" content="index, follow">
 
 <!-- Open Graph -->
-<meta property="og:type" content="business.business">
-<meta property="og:title" content="H-H Book Center & Photostate | Professional Printing & Student Services">
-<meta property="og:description" content="Fast, reliable and affordable printing, photocopy, stationery and digital services under one roof.">
-<meta property="og:image" content="logo.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="H-H Book Center & Photostate">
+<meta property="og:url" content="https://h-h-book-center-zeta.vercel.app/">
+<meta property="og:title" content="H-H Book Center & Photostate | Books, Stationery & Print Services">
+<meta property="og:description" content="Books, stationery and reliable printing services in Mehrewala. Message us to check current stock availability.">
+<meta property="og:image" content="https://h-h-book-center-zeta.vercel.app/logo.png">
+<meta property="og:image:alt" content="H-H Book Center & Photostate logo">
 <meta property="og:locale" content="en_PK">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="H-H Book Center & Photostate | Books, Stationery & Print Services">
+<meta name="twitter:description" content="Books, stationery and reliable printing services in Mehrewala. Message us to check current stock availability.">
+<meta name="twitter:image" content="https://h-h-book-center-zeta.vercel.app/logo.png">
 
 <!-- Structured Data -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
+  "@id": "https://h-h-book-center-zeta.vercel.app/#localbusiness",
   "name": "H-H Book Center & Photostate",
-  "image": "logo.png",
+  "url": "https://h-h-book-center-zeta.vercel.app/",
+  "image": "https://h-h-book-center-zeta.vercel.app/logo.png",
+  "logo": "https://h-h-book-center-zeta.vercel.app/logo.png",
+  "description": "Books, stationery, printing, photocopy, binding, typing and student services in Mehrewala, Pakistan.",
   "telephone": ["+923354656732", "+923326162728"],
   "email": "shakirmhussain12@gmail.com",
   "address": {
@@ -32,7 +44,41 @@
     "addressLocality": "Mehrewala",
     "addressCountry": "PK"
   },
-  "openingHours": ["Mo-Sa 08:00-13:30", "Mo-Sa 16:30-20:00", "Su 08:00-20:00"],
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=8HR2%2B3VH%20Mehrewala",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "https://schema.org/Monday",
+        "https://schema.org/Tuesday",
+        "https://schema.org/Wednesday",
+        "https://schema.org/Thursday",
+        "https://schema.org/Friday",
+        "https://schema.org/Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "13:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "https://schema.org/Monday",
+        "https://schema.org/Tuesday",
+        "https://schema.org/Wednesday",
+        "https://schema.org/Thursday",
+        "https://schema.org/Friday",
+        "https://schema.org/Saturday"
+      ],
+      "opens": "16:30",
+      "closes": "20:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "https://schema.org/Sunday",
+      "opens": "08:00",
+      "closes": "20:00"
+    }
+  ],
   "priceRange": "Rs"
 }
 </script>
@@ -165,7 +211,7 @@ nav.main-nav a:hover::after{width:100%;}
 .menu-toggle.open span:nth-child(2){opacity:0;}
 .menu-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
 
-@media(max-width:980px){
+@media(max-width:1100px){
   nav.main-nav{
     position:fixed; top:0; right:0; height:100vh; width:min(320px,80vw);
     background:var(--royal-deep); flex-direction:column; align-items:flex-start; justify-content:center;
@@ -261,6 +307,9 @@ nav.main-nav a:hover::after{width:100%;}
 .services-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:26px;}
 @media(max-width:980px){.services-grid{grid-template-columns:repeat(2,1fr);}}
 @media(max-width:640px){.services-grid{grid-template-columns:1fr;}}
+
+.stock-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:26px;}
+@media(max-width:640px){.stock-grid{grid-template-columns:1fr;}}
 
 .catalog-card{
   position:relative; background:#fff; border:1px solid var(--line); border-radius:var(--radius-md);
@@ -533,6 +582,7 @@ header{background:rgba(255,255,255,.96);border-bottom-color:var(--line);}
       <a href="#home">Home</a>
       <a href="#about">About</a>
       <a href="#services">Services</a>
+      <a href="#books-stationery">Books &amp; Stationery</a>
       <a href="#pricing">Price List</a>
       <a href="#gallery">Gallery</a>
       <a href="#reviews">Reviews</a>
@@ -559,7 +609,8 @@ header{background:rgba(255,255,255,.96);border-bottom-color:var(--line);}
       <p class="lead">Fast, reliable and affordable printing, photocopy, stationery and digital services — all under one roof, built for students, freelancers and businesses alike.</p>
       <div class="hero-cta">
         <a href="https://chat-six-xi.vercel.app" target="_blank" rel="noopener" class="btn btn-gold btn-lg">Send Your File</a>
-        <a href="https://wa.me/923354656732" target="_blank" rel="noopener" class="btn btn-outline btn-lg" style="color:#fff; border-color:rgba(255,255,255,.4);">WhatsApp Now</a>
+        <a href="#pricing" class="btn btn-outline btn-lg" style="color:#fff; border-color:rgba(255,255,255,.4);">View Price List</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=8HR2%2B3VH%20Mehrewala" target="_blank" rel="noopener" class="btn btn-outline btn-lg" style="color:#fff; border-color:rgba(255,255,255,.4);">Get Directions</a>
       </div>
       <div class="hero-stats">
         <div class="stat"><div class="num" data-count="7"><span>0</span><span class="plus">+</span></div><div class="lbl">Years Experience</div></div>
@@ -750,6 +801,33 @@ header{background:rgba(255,255,255,.96);border-bottom-color:var(--line);}
     </div>
 
     <div class="no-color-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>Please note: Color printing is currently not offered at this location.</div>
+  </div>
+</section>
+
+<!-- ============ BOOKS & STATIONERY ============ -->
+<section class="section" id="books-stationery" style="background:var(--soft-gray);">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Books &amp; Stationery</span>
+      <h2 class="section-title">Looking for Something for School?</h2>
+      <p class="section-sub" style="margin-left:auto; margin-right:auto;">Ask us about books and stationery before you visit. Send the title or item you need and we’ll confirm what’s currently available.</p>
+    </div>
+    <div class="stock-grid">
+      <article class="catalog-card reveal">
+        <span class="cat-index">Books</span>
+        <div class="catalog-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 1 4 17.5z"/><path d="M4 17.5A2.5 2.5 0 0 1 6.5 15H20M8 7h8M8 10h6"/></svg></div>
+        <h3>Books</h3>
+        <p class="section-sub">Looking for a particular book? Ask us to confirm availability.</p>
+        <a class="btn btn-ghost-royal" href="https://wa.me/923354656732?text=Hi%2C%20please%20let%20me%20know%20which%20books%20are%20currently%20available." target="_blank" rel="noopener">Ask about books</a>
+      </article>
+      <article class="catalog-card reveal">
+        <span class="cat-index">Stationery</span>
+        <div class="catalog-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m4 16 10-10 4 4L8 20H4z"/><path d="m12 8 4 4M4 20h16"/></svg></div>
+        <h3>Stationery</h3>
+        <p class="section-sub">Tell us what you need and we’ll check current stock for you.</p>
+        <a class="btn btn-ghost-royal" href="https://wa.me/923354656732?text=Hi%2C%20please%20let%20me%20know%20what%20stationery%20is%20currently%20available." target="_blank" rel="noopener">Ask about stationery</a>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -1086,6 +1164,7 @@ header{background:rgba(255,255,255,.96);border-bottom-color:var(--line);}
         <h4>Services</h4>
         <ul>
           <li><a href="#services">Printing &amp; Copying</a></li>
+          <li><a href="#books-stationery">Books &amp; Stationery</a></li>
           <li><a href="#services">Binding &amp; Finishing</a></li>
           <li><a href="#services">Typing Services</a></li>
           <li><a href="#services">Design Studio</a></li>
